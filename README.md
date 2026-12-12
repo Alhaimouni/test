@@ -19,4 +19,4 @@ Open `index.html` in a browser, or run `python3 -m http.server` and visit http:/
 Settings → Pages → Deploy from branch → `main` / root.
 
 ## Update the photo
-Replace `assets/me.jpg` with a new image (a square, face-forward photo works best).
+Add your photo to `assets/` and point the `<img>` in `index.html` at it (it currently shows `assets/placeholder.svg`). A square, face-forward photo works best.
